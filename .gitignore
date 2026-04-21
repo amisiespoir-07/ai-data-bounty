@@ -1,0 +1,47 @@
+# Anchor
+.anchor
+target/
+**/*.rs.bk
+node_modules/
+test-ledger/
+.DS_Store
+
+# IDL
+*.so
+
+# Environment
+.env
+.env.local
+.env.production
+*.pem
+*.json.keypair
+harness-keypair.json
+
+# Next.js
+app/.next/
+app/out/
+app/build/
+app/dist/
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
